@@ -1,16 +1,6 @@
 {
   "runs": [
     {
-      "run_number": 189,
-      "run_url": "https://github.com/rakibsanto/raad-ai-automation/actions/runs/41182290625",
-      "timestamp": "2026-10-31T09:11:34.017696Z",
-      "passed": 4,
-      "failed": 63,
-      "total": 100,
-      "bugs": 63,
-      "pass_rate": "4.0%"
-    },
-    {
       "run_number": 190,
       "run_url": "https://github.com/rakibsanto/raad-ai-automation/actions/runs/41289337520",
       "timestamp": "2026-11-01T09:51:19.502897Z",
@@ -494,6 +484,16 @@
       "run_number": 240,
       "run_url": "https://github.com/rakibsanto/raad-ai-automation/actions/runs/51009362498",
       "timestamp": "2026-12-22T09:06:47.998228Z",
+      "passed": 6,
+      "failed": 0,
+      "total": 6,
+      "bugs": 0,
+      "pass_rate": "100.0%"
+    },
+    {
+      "run_number": 241,
+      "run_url": "https://github.com/rakibsanto/raad-ai-automation/actions/runs/51283551739",
+      "timestamp": "2026-12-23T08:58:13.099113Z",
       "passed": 6,
       "failed": 0,
       "total": 6,
