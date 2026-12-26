@@ -1,16 +1,6 @@
 {
   "runs": [
     {
-      "run_number": 192,
-      "run_url": "https://github.com/rakibsanto/raad-ai-automation/actions/runs/41606786991",
-      "timestamp": "2026-11-03T09:46:01.634791Z",
-      "passed": 6,
-      "failed": 0,
-      "total": 6,
-      "bugs": 0,
-      "pass_rate": "100.0%"
-    },
-    {
       "run_number": 193,
       "run_url": "https://github.com/rakibsanto/raad-ai-automation/actions/runs/41799525720",
       "timestamp": "2026-11-04T09:11:35.044025Z",
@@ -499,6 +489,16 @@
       "total": 71,
       "bugs": 58,
       "pass_rate": "8.5%"
+    },
+    {
+      "run_number": 244,
+      "run_url": "https://github.com/rakibsanto/raad-ai-automation/actions/runs/51918927222",
+      "timestamp": "2026-12-26T09:21:35.169141Z",
+      "passed": 6,
+      "failed": 58,
+      "total": 71,
+      "bugs": 58,
+      "pass_rate": "8.5%"
     }
   ],
   "fingerprints": {
@@ -580,9 +580,8 @@
     },
     "318b5b7cebe6": {
       "first_seen_run": 152,
-      "last_seen_run": 243,
+      "last_seen_run": 244,
       "runs_seen": [
-        186,
         187,
         188,
         189,
@@ -611,7 +610,8 @@
         236,
         237,
         242,
-        243
+        243,
+        244
       ]
     },
     "df51c366515a": {
@@ -791,7 +791,7 @@
     },
     "3658cd500473": {
       "first_seen_run": 199,
-      "last_seen_run": 243,
+      "last_seen_run": 244,
       "runs_seen": [
         199,
         200,
@@ -814,7 +814,8 @@
         236,
         237,
         242,
-        243
+        243,
+        244
       ]
     },
     "a5fb68cd9244": {
@@ -865,7 +866,7 @@
     },
     "568622a541b1": {
       "first_seen_run": 205,
-      "last_seen_run": 243,
+      "last_seen_run": 244,
       "runs_seen": [
         205,
         206,
@@ -884,7 +885,8 @@
         236,
         237,
         242,
-        243
+        243,
+        244
       ]
     },
     "dceb561c8dfb": {
@@ -956,26 +958,29 @@
     },
     "0f8c230154f6": {
       "first_seen_run": 242,
-      "last_seen_run": 243,
+      "last_seen_run": 244,
       "runs_seen": [
         242,
-        243
+        243,
+        244
       ]
     },
     "0e9c783eac5b": {
       "first_seen_run": 242,
-      "last_seen_run": 243,
+      "last_seen_run": 244,
       "runs_seen": [
         242,
-        243
+        243,
+        244
       ]
     },
     "51c720c7f159": {
       "first_seen_run": 242,
-      "last_seen_run": 243,
+      "last_seen_run": 244,
       "runs_seen": [
         242,
-        243
+        243,
+        244
       ]
     }
   }
